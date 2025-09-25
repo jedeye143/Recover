@@ -17,109 +17,109 @@ build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = RGPH
 build_property.RootNamespace = RGPH
-build_property.ProjectDir = C:\Users\testuser.TAGOY.001\Desktop\nts-rgph-web-app\
+build_property.ProjectDir = C:\Users\chell\source\repos\Recover\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\testuser.TAGOY.001\Desktop\nts-rgph-web-app
+build_property.MSBuildProjectDirectory = C:\Users\chell\source\repos\Recover
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Account/Dashboard.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Account/Dashboard.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxEYXNoYm9hcmQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Account/ForgotPassword.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Account/ForgotPassword.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxGb3Jnb3RQYXNzd29yZC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Account/Login.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Account/Login.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Account/Profile.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Account/Profile.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxQcm9maWxlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Account/Protection.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Account/Protection.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxQcm90ZWN0aW9uLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Account/Register.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Account/Register.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Account/ResetPassword.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Account/ResetPassword.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZXNldFBhc3N3b3JkLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Home/Index.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Home/Privacy.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/PremiumJourney/FreeTrialSuccess.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/PremiumJourney/FreeTrialSuccess.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlbWl1bUpvdXJuZXlcRnJlZVRyaWFsU3VjY2Vzcy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/PremiumJourney/Index.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/PremiumJourney/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlbWl1bUpvdXJuZXlcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/PremiumJourney/Step2.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/PremiumJourney/Step2.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlbWl1bUpvdXJuZXlcU3RlcDIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/PremiumJourney/Step3.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/PremiumJourney/Step3.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlbWl1bUpvdXJuZXlcU3RlcDMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/PremiumJourney/Step4.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/PremiumJourney/Step4.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlbWl1bUpvdXJuZXlcU3RlcDQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/PremiumJourney/SubscriptionSuccess.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/PremiumJourney/SubscriptionSuccess.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlbWl1bUpvdXJuZXlcU3Vic2NyaXB0aW9uU3VjY2Vzcy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Shared/Error.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Shared/_PremiumJourneyLayout.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Shared/_PremiumJourneyLayout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9QcmVtaXVtSm91cm5leUxheW91dC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Shared/_Stepper.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Shared/_Stepper.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9TdGVwcGVyLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/_ViewImports.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/_ViewStart.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Shared/_AuthLayout.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Shared/_AuthLayout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BdXRoTGF5b3V0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = b-ew91u9xfsd
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Shared/_Layout.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-50apfv7hxd
 
-[C:/Users/testuser.TAGOY.001/Desktop/nts-rgph-web-app/Views/Shared/_LoginLayout.cshtml]
+[C:/Users/chell/source/repos/Recover/Views/Shared/_LoginLayout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Mb2dpbkxheW91dC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = b-fzpimv7izp

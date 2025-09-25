@@ -1,0 +1,12 @@
+﻿[
+  {
+    "relation": [ "delegate_permission/common.handle_urls" ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.companyname.recovery_ph",
+      "sha256_cert_fingerprints": [
+        "61:7B:5B:80:1E:F0:2A:D5:11:68:1C:87:74:66:A5:3A:99:F3:C1:3F:DC:51:1E:50:80:A3:35:CB:CD:D9:E7:3C"
+      ]
+    }
+  }
+]

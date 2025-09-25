@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\testuser.TAGOY.001\\Desktop\\nts-rgph-web-app\\RGPH.csproj": {}
+    "C:\\Users\\chell\\source\\repos\\Recover\\RGPH.csproj": {}
   },
   "projects": {
-    "C:\\Users\\testuser.TAGOY.001\\Desktop\\nts-rgph-web-app\\RGPH.csproj": {
+    "C:\\Users\\chell\\source\\repos\\Recover\\RGPH.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\testuser.TAGOY.001\\Desktop\\nts-rgph-web-app\\RGPH.csproj",
+        "projectUniqueName": "C:\\Users\\chell\\source\\repos\\Recover\\RGPH.csproj",
         "projectName": "RGPH",
-        "projectPath": "C:\\Users\\testuser.TAGOY.001\\Desktop\\nts-rgph-web-app\\RGPH.csproj",
-        "packagesPath": "C:\\Users\\testuser.TAGOY.001\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\testuser.TAGOY.001\\Desktop\\nts-rgph-web-app\\obj\\",
+        "projectPath": "C:\\Users\\chell\\source\\repos\\Recover\\RGPH.csproj",
+        "packagesPath": "C:\\Users\\chell\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\chell\\source\\repos\\Recover\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\testuser.TAGOY.001\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\chell\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -45,7 +45,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.200"
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -75,7 +75,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
